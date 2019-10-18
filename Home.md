@@ -22,3 +22,8 @@ https://github.com/expertiza/expertiza/pull/1253
 http://wiki.expertiza.ncsu.edu/index.php/CSC/ECE_517_Fall_2018/E1834_Improve_email_notifications
 
 So tests should be written for this feature too, to make sure that the instructor does get emailed.
+
+* Reviewers don't get e-mailed when their authors resubmit， #1330
+1. link -  https://github.com/expertiza/expertiza/issues/1330
+* Cc: instructor on e-mail to students #87
+2. link - https://github.com/expertiza/expertiza/issues/87
