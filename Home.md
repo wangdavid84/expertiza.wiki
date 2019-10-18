@@ -27,3 +27,7 @@ So tests should be written for this feature too, to make sure that the instructo
 1. link -  https://github.com/expertiza/expertiza/issues/1330
 * Cc: instructor on e-mail to students #87
 2. link - https://github.com/expertiza/expertiza/issues/87
+* It's sometimes very difficult for an instructor to see if Expertiza is e-mailing students when it should. It would be very helpful to have a profile attribute for an instructor to get a copy of all e-mails (or certain kinds of e-mails) sent to students.
+* Related to #111 Include links in e-mail notifications #111, which should be included in the same project.
+3. link - https://github.com/expertiza/expertiza/issues/111
+
