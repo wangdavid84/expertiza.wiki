@@ -31,3 +31,7 @@ So tests should be written for this feature too, to make sure that the instructo
 * Related to #111 Include links in e-mail notifications #111, which should be included in the same project.
 3. link - https://github.com/expertiza/expertiza/issues/111
 
+# issue
+* when student checked email_on_review on profile page, the attribute can not be saved
+* The same issue also happened in the email_on_submission and email_on_review_of_review, and the 
+* instructor attribute get an copy_of_emails
